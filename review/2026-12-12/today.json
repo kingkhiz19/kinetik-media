@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-12",
+ "platforms": [
+  "TikTok",
+  "Instagram",
+  "Facebook",
+  "X"
+ ],
+ "videos": [
+  {
+   "file": "2026-12-12-s1-opportunity.mp4",
+   "url": "https://raw.githubusercontent.com/kingkhiz19/kinetik-media/main/review/2026-12-12/2026-12-12-s1-opportunity.mp4",
+   "format": "opportunity",
+   "theme": "paper",
+   "voice": "Orus",
+   "seconds": 26.28,
+   "hook": "Are you a marketing agency still waiting for the phone to ring?",
+   "caption": "Marketing agencies: 10,250 UK businesses turned one last week. They survived year one. Now they want growth. Here's where they are.",
+   "hashtags": [
+    "#marketingagencies",
+    "#marketingagencieuk",
+    "#ukbusiness",
+    "#smallbusinessuk",
+    "#findingclients",
+    "#b2bsales",
+    "#london"
+   ],
+   "week": "w/c 30 Nov 2026"
+  },
+  {
+   "file": "2026-12-12-s2-ladder.mp4",
+   "url": "https://raw.githubusercontent.com/kingkhiz19/kinetik-media/main/review/2026-12-12/2026-12-12-s2-ladder.mp4",
+   "format": "ladder",
+   "theme": "paper",
+   "voice": "Sadaltager",
+   "seconds": 36.12,
+   "hook": "Five levels of buying moments. All five happen thousands of times a week.",
+   "caption": "Five moments a business starts spending money, with how many happened in the UK last week. Opened, moved, new director, first birthday, ten years in.",
+   "hashtags": [
+    "#salestips",
+    "#findingclients",
+    "#b2bsales",
+    "#ukbusiness",
+    "#smallbusinessuk",
+    "#businessopportunities"
+   ],
+   "week": "w/c 30 Nov 2026"
+  }
+ ]
+}
