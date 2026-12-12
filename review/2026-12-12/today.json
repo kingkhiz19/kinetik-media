@@ -4,7 +4,8 @@
   "TikTok",
   "Instagram",
   "Facebook",
-  "X"
+  "X",
+  "YouTube"
  ],
  "videos": [
   {
@@ -48,20 +49,20 @@
   },
   {
    "file": "2026-12-12-s3-quote.mp4",
-   "url": "https://cdn.jsdelivr.net/gh/kingkhiz19/kinetik-media@5b49a11b4b295e8109ce3906d08fcff14a65b23f/review/2026-12-12/2026-12-12-s3-quote.mp4",
+   "url": "https://cdn.jsdelivr.net/gh/kingkhiz19/kinetik-media@a0e742c64d99f60d4eb2a9bbf2381d49f687589a/review/2026-12-12/2026-12-12-s3-quote.mp4",
    "format": "quote",
-   "theme": "night",
+   "theme": "paper",
    "voice": "Gacrux",
-   "seconds": 29.14,
-   "hook": "The former president of Y Combinator once said something every founder needs to hear.",
-   "caption": "Former president of Y Combinator: \"Be a doer, not a talker.\" — Sam Altman. So stop planning. Start.",
+   "seconds": 22.21,
+   "hook": "The founder of Dyson once said something every founder needs to hear.",
+   "caption": "Founder of Dyson: \"Enjoy failure and learn from it. You never learn from success.\" — James Dyson. Your first launch doesn't need to work. It needs to happen.",
    "hashtags": [
     "#motivation",
     "#entrepreneur",
     "#startabusiness",
     "#smallbusinessuk",
     "#businessmindset",
-    "#samaltman"
+    "#jamesdyson"
    ],
    "week": "w/c 30 Nov 2026"
   }
