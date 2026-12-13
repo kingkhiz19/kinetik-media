@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-13",
+ "platforms": [
+  "TikTok",
+  "Instagram",
+  "Facebook",
+  "X",
+  "YouTube"
+ ],
+ "videos": [
+  {
+   "file": "2026-12-13-s2-street.mp4",
+   "url": "https://cdn.jsdelivr.net/gh/kingkhiz19/kinetik-media@53a319ef93c3b14c4168c3260f73e9e9a02561e6/review/2026-12-13/2026-12-13-s2-street.mp4",
+   "format": "street",
+   "theme": "paper",
+   "voice": "Achird",
+   "seconds": 27.54,
+   "hook": "Same street. Same skills. Only one got the work.",
+   "caption": "how to win more clients",
+   "hashtags": [
+    "#business",
+    "#entrepreneur",
+    "#smallbusiness",
+    "#salestips",
+    "#businesstips"
+   ],
+   "week": "w/c 30 Nov 2026",
+   "posts": {
+    "TikTok": {
+     "caption": "how to win more clients",
+     "tags": [
+      "#business",
+      "#entrepreneur",
+      "#smallbusiness",
+      "#salestips",
+      "#businesstips"
+     ],
+     "text": "how to win more clients #business #entrepreneur #smallbusiness #salestips #businesstips"
+    },
+    "Instagram": {
+     "caption": "how to win more clients",
+     "tags": [
+      "#business",
+      "#entrepreneur",
+      "#smallbusiness",
+      "#salestips",
+      "#businesstips"
+     ],
+     "text": "how to win more clients #business #entrepreneur #smallbusiness #salestips #businesstips"
+    },
+    "YouTube": {
+     "caption": "how to win more clients",
+     "tags": [
+      "#business",
+      "#entrepreneur",
+      "#smallbusiness"
+     ],
+     "text": "how to win more clients #business #entrepreneur #smallbusiness"
+    },
+    "Facebook": {
+     "caption": "how to win more clients",
+     "tags": [
+      "#business",
+      "#entrepreneur"
+     ],
+     "text": "how to win more clients #business #entrepreneur"
+    },
+    "X": {
+     "caption": "how to win more clients",
+     "tags": [
+      "#business",
+      "#entrepreneur"
+     ],
+     "text": "how to win more clients #business #entrepreneur"
+    }
+   }
+  }
+ ]
+}
