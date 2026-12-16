@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-16",
+ "platforms": [
+  "TikTok",
+  "Instagram",
+  "Facebook",
+  "X",
+  "YouTube"
+ ],
+ "videos": [
+  {
+   "file": "2026-12-16-s2-ladder.mp4",
+   "url": "https://cdn.jsdelivr.net/gh/kingkhiz19/kinetik-media@b9897886cbeaea3f956b00f72849194332ac0549/review/2026-12-16/2026-12-16-s2-ladder.mp4",
+   "format": "ladder",
+   "theme": "paper",
+   "voice": "Sadaltager",
+   "seconds": 31.27,
+   "hook": "Five levels of finding new clients. Only level five is about timing.",
+   "caption": "how to get new customers",
+   "hashtags": [
+    "#business",
+    "#entrepreneur",
+    "#smallbusiness",
+    "#salestips",
+    "#businesstips"
+   ],
+   "week": "w/c 7 Dec 2026",
+   "posts": {
+    "TikTok": {
+     "caption": "how to get new customers",
+     "tags": [
+      "#business",
+      "#entrepreneur",
+      "#smallbusiness",
+      "#salestips",
+      "#businesstips"
+     ],
+     "text": "how to get new customers #business #entrepreneur #smallbusiness #salestips #businesstips"
+    },
+    "Instagram": {
+     "caption": "how to get new customers",
+     "tags": [
+      "#business",
+      "#entrepreneur",
+      "#smallbusiness",
+      "#salestips",
+      "#businesstips"
+     ],
+     "text": "how to get new customers #business #entrepreneur #smallbusiness #salestips #businesstips"
+    },
+    "YouTube": {
+     "caption": "how to get new customers",
+     "tags": [
+      "#business",
+      "#entrepreneur",
+      "#smallbusiness"
+     ],
+     "text": "how to get new customers #business #entrepreneur #smallbusiness"
+    },
+    "Facebook": {
+     "caption": "how to get new customers",
+     "tags": [
+      "#business",
+      "#entrepreneur"
+     ],
+     "text": "how to get new customers #business #entrepreneur"
+    },
+    "X": {
+     "caption": "how to get new customers",
+     "tags": [
+      "#business",
+      "#entrepreneur"
+     ],
+     "text": "how to get new customers #business #entrepreneur"
+    }
+   }
+  },
+  {
+   "file": "2026-12-16-s3-quote.mp4",
+   "url": "https://cdn.jsdelivr.net/gh/kingkhiz19/kinetik-media@7efcd72ea45b094097ff1cd1097efa0ab8c7ddb9/review/2026-12-16/2026-12-16-s3-quote.mp4",
+   "format": "quote",
+   "theme": "night",
+   "voice": "Gacrux",
+   "seconds": 20.78,
+   "hook": "Henry Ford once said this to every founder.",
+   "caption": "business motivation for founders",
+   "hashtags": [
+    "#motivation",
+    "#mindset",
+    "#hopecore",
+    "#startabusiness",
+    "#businessmindset"
+   ],
+   "week": "w/c 7 Dec 2026",
+   "posts": {
+    "TikTok": {
+     "caption": "business motivation for founders",
+     "tags": [
+      "#motivation",
+      "#mindset",
+      "#hopecore",
+      "#startabusiness",
+      "#businessmindset"
+     ],
+     "text": "business motivation for founders #motivation #mindset #hopecore #startabusiness #businessmindset"
+    },
+    "Instagram": {
+     "caption": "business motivation for founders",
+     "tags": [
+      "#motivation",
+      "#mindset",
+      "#hopecore",
+      "#startabusiness",
+      "#businessmindset"
+     ],
+     "text": "business motivation for founders #motivation #mindset #hopecore #startabusiness #businessmindset"
+    },
+    "YouTube": {
+     "caption": "business motivation for founders",
+     "tags": [
+      "#motivation",
+      "#mindset",
+      "#hopecore"
+     ],
+     "text": "business motivation for founders #motivation #mindset #hopecore"
+    },
+    "Facebook": {
+     "caption": "business motivation for founders",
+     "tags": [
+      "#motivation",
+      "#mindset"
+     ],
+     "text": "business motivation for founders #motivation #mindset"
+    },
+    "X": {
+     "caption": "business motivation for founders",
+     "tags": [
+      "#motivation",
+      "#mindset"
+     ],
+     "text": "business motivation for founders #motivation #mindset"
+    }
+   }
+  }
+ ]
+}
