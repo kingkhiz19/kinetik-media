@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-18",
+ "platforms": [
+  "TikTok",
+  "Instagram",
+  "Facebook",
+  "X",
+  "YouTube"
+ ],
+ "videos": [
+  {
+   "file": "2026-12-18-s2-ladder.mp4",
+   "url": "https://cdn.jsdelivr.net/gh/kingkhiz19/kinetik-media@269e0379f7fd3a91637318c9c7800fd8cad5d108/review/2026-12-18/2026-12-18-s2-ladder.mp4",
+   "format": "ladder",
+   "theme": "paper",
+   "voice": "Sadaltager",
+   "seconds": 31.27,
+   "hook": "Five levels of finding new clients. Only level five is about timing.",
+   "caption": "how to find clients",
+   "hashtags": [
+    "#business",
+    "#entrepreneur",
+    "#smallbusiness",
+    "#salestips",
+    "#businesstips"
+   ],
+   "week": "w/c 7 Dec 2026",
+   "posts": {
+    "TikTok": {
+     "caption": "how to find clients",
+     "tags": [
+      "#business",
+      "#entrepreneur",
+      "#smallbusiness",
+      "#salestips",
+      "#businesstips"
+     ],
+     "text": "how to find clients #business #entrepreneur #smallbusiness #salestips #businesstips"
+    },
+    "Instagram": {
+     "caption": "how to find clients",
+     "tags": [
+      "#business",
+      "#entrepreneur",
+      "#smallbusiness",
+      "#salestips",
+      "#businesstips"
+     ],
+     "text": "how to find clients #business #entrepreneur #smallbusiness #salestips #businesstips"
+    },
+    "YouTube": {
+     "caption": "how to find clients",
+     "tags": [
+      "#business",
+      "#entrepreneur",
+      "#smallbusiness"
+     ],
+     "text": "how to find clients #business #entrepreneur #smallbusiness"
+    },
+    "Facebook": {
+     "caption": "how to find clients",
+     "tags": [
+      "#business",
+      "#entrepreneur"
+     ],
+     "text": "how to find clients #business #entrepreneur"
+    },
+    "X": {
+     "caption": "how to find clients",
+     "tags": [
+      "#business",
+      "#entrepreneur"
+     ],
+     "text": "how to find clients #business #entrepreneur"
+    }
+   }
+  },
+  {
+   "file": "2026-12-18-s3-quote.mp4",
+   "url": "https://cdn.jsdelivr.net/gh/kingkhiz19/kinetik-media@1ffa10448e9020f484e41c6effd0c639ba7de17f/review/2026-12-18/2026-12-18-s3-quote.mp4",
+   "format": "quote",
+   "theme": "paper",
+   "voice": "Gacrux",
+   "seconds": 18.24,
+   "hook": "The co-founder of Apple once said this to every founder.",
+   "caption": "motivation to start a business",
+   "hashtags": [
+    "#motivation",
+    "#mindset",
+    "#hopecore",
+    "#startabusiness",
+    "#businessmindset"
+   ],
+   "week": "w/c 7 Dec 2026",
+   "posts": {
+    "TikTok": {
+     "caption": "motivation to start a business",
+     "tags": [
+      "#motivation",
+      "#mindset",
+      "#hopecore",
+      "#startabusiness",
+      "#businessmindset"
+     ],
+     "text": "motivation to start a business #motivation #mindset #hopecore #startabusiness #businessmindset"
+    },
+    "Instagram": {
+     "caption": "motivation to start a business",
+     "tags": [
+      "#motivation",
+      "#mindset",
+      "#hopecore",
+      "#startabusiness",
+      "#businessmindset"
+     ],
+     "text": "motivation to start a business #motivation #mindset #hopecore #startabusiness #businessmindset"
+    },
+    "YouTube": {
+     "caption": "motivation to start a business",
+     "tags": [
+      "#motivation",
+      "#mindset",
+      "#hopecore"
+     ],
+     "text": "motivation to start a business #motivation #mindset #hopecore"
+    },
+    "Facebook": {
+     "caption": "motivation to start a business",
+     "tags": [
+      "#motivation",
+      "#mindset"
+     ],
+     "text": "motivation to start a business #motivation #mindset"
+    },
+    "X": {
+     "caption": "motivation to start a business",
+     "tags": [
+      "#motivation",
+      "#mindset"
+     ],
+     "text": "motivation to start a business #motivation #mindset"
+    }
+   }
+  }
+ ]
+}
